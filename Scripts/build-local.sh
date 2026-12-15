@@ -44,7 +44,7 @@ for module in Baram BaramWidget; do
     printf '%s\n' "${files[@]}" > "$build/$module.sources"
     for arch in arm64 x86_64; do
         xcrun swiftc -target "$arch-apple-macosx14.0" -sdk "$sdk" -O -whole-module-optimization \
-          -module-name "$module" -const-gather-protocols-list "$build/protocols.json" \
+          -module-name "$module" -Xfrontend -const-gather-protocols-file -Xfrontend "$build/protocols.json" \
           -emit-const-values-path "$build/$module.$arch.const.json" "${files[@]}" ${entry_flags[@]+"${entry_flags[@]}"} -o "$build/$module.$arch"
     done
     printf '%s\n' "$build/$module.arm64.const.json" > "$build/$module.constlist"
