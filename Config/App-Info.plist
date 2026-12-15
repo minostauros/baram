@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>바람</string>
+	<key>CFBundleName</key>
+	<string>바람</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ko</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>kr.baram.air.region</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>baram-air</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSHumanReadableCopyright</key>
+	<string>Open-Meteo · Copernicus Atmosphere Monitoring Service (CAMS)</string>
+	<key>NSLocationUsageDescription</key>
+	<string>가까운 측정소나 지역을 찾기 위해 현재 위치를 사용합니다. 실제 좌표를 저장하거나 전송하지 않습니다.</string>
+</dict>
+</plist>

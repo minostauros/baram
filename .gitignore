@@ -1,0 +1,15 @@
+.DS_Store
+._*
+/build/
+/dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.env
+.env.*
+air-preferences.json
+airkorea_api_key
+airkorea_api_endpoint
+*.p12
+*.mobileprovision
+*.provisionprofile

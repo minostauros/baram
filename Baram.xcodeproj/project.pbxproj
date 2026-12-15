@@ -1,0 +1,410 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		000000000000000000000001 = {
+			isa = "PBXFileReference";
+			path = "App/BaramApp.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000002 = {
+			isa = "PBXFileReference";
+			path = "Widget/BaramWidget.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 = {
+			isa = "PBXFileReference";
+			path = "Shared/Region.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 = {
+			isa = "PBXFileReference";
+			path = "Shared/AirQuality.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 = {
+			isa = "PBXFileReference";
+			path = "Shared/Palette.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 = {
+			isa = "PBXFileReference";
+			path = "App/AppIcon.icns";
+			lastKnownFileType = "image.icns";
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 = {
+			isa = "PBXFileReference";
+			path = "App/Resources/Stations.json";
+			lastKnownFileType = "text.json";
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 = {
+			isa = "PBXFileReference";
+			path = "Config/App-Info.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 = {
+			isa = "PBXFileReference";
+			path = "Config/Widget-Info.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A = {
+			isa = "PBXFileReference";
+			path = "Config/Network.entitlements";
+			lastKnownFileType = "text.plist.entitlements";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B = {
+			isa = "PBXFileReference";
+			path = "Config/App.entitlements";
+			lastKnownFileType = "text.plist.entitlements";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000C = {
+			isa = "PBXFileReference";
+			path = "Baram.app";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		00000000000000000000000D = {
+			isa = "PBXFileReference";
+			path = "BaramWidget.appex";
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		00000000000000000000000E = {
+			isa = "PBXGroup";
+			name = "Products";
+			children = (
+				00000000000000000000000C,
+				00000000000000000000000D,
+			);
+			sourceTree = "<group>";
+		};
+		00000000000000000000000F = {
+			isa = "PBXGroup";
+			children = (
+				000000000000000000000001,
+				000000000000000000000002,
+				000000000000000000000003,
+				000000000000000000000004,
+				000000000000000000000005,
+				000000000000000000000006,
+				000000000000000000000007,
+				000000000000000000000008,
+				000000000000000000000009,
+				00000000000000000000000A,
+				00000000000000000000000B,
+				00000000000000000000000E,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				SWIFT_VERSION = "5.0";
+				SDKROOT = "macosx";
+				CLANG_ENABLE_MODULES = "YES";
+				DEAD_CODE_STRIPPING = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+		};
+		000000000000000000000011 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				SWIFT_VERSION = "5.0";
+				SDKROOT = "macosx";
+				CLANG_ENABLE_MODULES = "YES";
+				DEAD_CODE_STRIPPING = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+		};
+		000000000000000000000012 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				000000000000000000000010,
+				000000000000000000000011,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000013 = {
+			isa = "PBXProject";
+			attributes = {
+				LastSwiftUpdateCheck = "2700";
+			};
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "ko";
+			knownRegions = (
+				"ko",
+				"en",
+				"Base",
+			);
+			mainGroup = 00000000000000000000000F;
+			productRefGroup = 00000000000000000000000E;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00000000000000000000002C,
+				00000000000000000000001C,
+			);
+			buildConfigurationList = 000000000000000000000012;
+		};
+		000000000000000000000014 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				CODE_SIGN_STYLE = "Manual";
+				CODE_SIGN_IDENTITY = "-";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				ENABLE_APP_SANDBOX = "YES";
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = "YES";
+				CODE_SIGN_ENTITLEMENTS = "Config/Network.entitlements";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "3";
+				MARKETING_VERSION = "0.2.0";
+				PRODUCT_NAME = "BaramWidget";
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.baram.air.widget";
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				SKIP_INSTALL = "YES";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+		};
+		000000000000000000000015 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				CODE_SIGN_STYLE = "Manual";
+				CODE_SIGN_IDENTITY = "-";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				ENABLE_APP_SANDBOX = "YES";
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = "YES";
+				CODE_SIGN_ENTITLEMENTS = "Config/Network.entitlements";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "3";
+				MARKETING_VERSION = "0.2.0";
+				PRODUCT_NAME = "BaramWidget";
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.baram.air.widget";
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				SKIP_INSTALL = "YES";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+		};
+		000000000000000000000016 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				000000000000000000000014,
+				000000000000000000000015,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000017 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000002;
+		};
+		000000000000000000000018 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000003;
+		};
+		000000000000000000000019 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000004;
+		};
+		00000000000000000000001A = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000005;
+		};
+		00000000000000000000001B = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000017,
+				000000000000000000000018,
+				000000000000000000000019,
+				00000000000000000000001A,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001C = {
+			isa = "PBXNativeTarget";
+			name = "BaramWidget";
+			productName = "BaramWidget";
+			productType = "com.apple.product-type.app-extension";
+			productReference = 00000000000000000000000D;
+			buildConfigurationList = 000000000000000000000016;
+			buildRules = (
+			);
+			dependencies = (
+			);
+			buildPhases = (
+				00000000000000000000001B,
+			);
+		};
+		00000000000000000000001D = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 000000000000000000000013;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000001C;
+			remoteInfo = "BaramWidget";
+		};
+		00000000000000000000001E = {
+			isa = "PBXTargetDependency";
+			target = 00000000000000000000001C;
+			targetProxy = 00000000000000000000001D;
+		};
+		00000000000000000000001F = {
+			isa = "PBXBuildFile";
+			fileRef = 00000000000000000000000D;
+			settings = {
+				ATTRIBUTES = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		000000000000000000000020 = {
+			isa = "PBXCopyFilesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001F,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			name = "Embed App Extensions";
+			dstPath = "";
+			dstSubfolderSpec = 13;
+		};
+		000000000000000000000021 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				CODE_SIGN_STYLE = "Manual";
+				CODE_SIGN_IDENTITY = "-";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				ENABLE_APP_SANDBOX = "YES";
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = "YES";
+				CODE_SIGN_ENTITLEMENTS = "Config/App.entitlements";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "3";
+				MARKETING_VERSION = "0.2.0";
+				PRODUCT_NAME = "Baram";
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.baram.air";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+		};
+		000000000000000000000022 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				CODE_SIGN_STYLE = "Manual";
+				CODE_SIGN_IDENTITY = "-";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				ENABLE_APP_SANDBOX = "YES";
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = "YES";
+				CODE_SIGN_ENTITLEMENTS = "Config/App.entitlements";
+				GENERATE_INFOPLIST_FILE = "YES";
+				CURRENT_PROJECT_VERSION = "3";
+				MARKETING_VERSION = "0.2.0";
+				PRODUCT_NAME = "Baram";
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.baram.air";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+		};
+		000000000000000000000023 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				000000000000000000000021,
+				000000000000000000000022,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000024 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000001;
+		};
+		000000000000000000000025 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000003;
+		};
+		000000000000000000000026 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000004;
+		};
+		000000000000000000000027 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000005;
+		};
+		000000000000000000000028 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000024,
+				000000000000000000000025,
+				000000000000000000000026,
+				000000000000000000000027,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000029 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000006;
+		};
+		00000000000000000000002A = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000007;
+		};
+		00000000000000000000002B = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000029,
+				00000000000000000000002A,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000002C = {
+			isa = "PBXNativeTarget";
+			name = "Baram";
+			productName = "Baram";
+			productType = "com.apple.product-type.application";
+			productReference = 00000000000000000000000C;
+			buildConfigurationList = 000000000000000000000023;
+			buildRules = (
+			);
+			dependencies = (
+				00000000000000000000001E,
+			);
+			buildPhases = (
+				000000000000000000000028,
+				00000000000000000000002B,
+				000000000000000000000020,
+			);
+		};
+	};
+	rootObject = 000000000000000000000013;
+}
