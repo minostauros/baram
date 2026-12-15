@@ -60,7 +60,7 @@ source, output, identifier, package_type, executable, settings_folder = sys.argv
 with open(source, 'rb') as stream:
     info = plistlib.load(stream)
 info.update(CFBundleIdentifier=identifier, CFBundlePackageType=package_type,
-            CFBundleExecutable=executable, CFBundleVersion='3', CFBundleInfoDictionaryVersion='6.0',
+            CFBundleExecutable=executable, CFBundleVersion='4', CFBundleInfoDictionaryVersion='6.0',
             CFBundleShortVersionString='0.2.0', LSMinimumSystemVersion='14.0',
             CFBundleSupportedPlatforms=['MacOSX'], DTPlatformName='macosx',
             BaramLocalSettingsFolder=settings_folder)
